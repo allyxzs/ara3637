@@ -1,0 +1,33 @@
+{
+ "n": 3637,
+ "name": "Forests & Woodland Trails Bearing & Waypoint Calculator",
+ "function": "works bearings for forest trails from your own north/east offsets: distance, true and magnetic bearing, pace count",
+ "palette": "#4ade80",
+ "layout": "ledger",
+ "port": 36370,
+ "defaults": [
+  11.2,
+  8.4,
+  17.0,
+  0.75
+ ],
+ "result": [
+  14.0,
+  36.87,
+  19.87,
+  18666.67
+ ],
+ "inputs": [
+  "North offset (km)",
+  "East offset (km)",
+  "Magnetic declination (deg, east +)",
+  "Pace length (m)"
+ ],
+ "outputs": [
+  "Straight-line distance (km)",
+  "True bearing (deg)",
+  "Magnetic bearing (deg)",
+  "Paces to walk it"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 10 L88 52 H70 L96 86 H24 L50 52 H32Z\" fill=\"#4ade80\"/><path d=\"M60 86 V108\" stroke=\"#4ade80\" stroke-width=\"9\"/></svg>"
+}
