@@ -1,0 +1,10 @@
+name: ara3637
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Forests & Woodland Trails Bearing & Waypoint Calculator — works bearings for forest trails from your own north/east offsets: distance, true and magnetic bearing, pace count (ARA 3637, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3637:
+    main: src/main.cr
